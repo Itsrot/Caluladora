@@ -1,0 +1,20 @@
+body {
+    font-family: "Arial", sans-serif;
+    background-color: lightgray;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    width: 300px;
+}
+
+input[type="submit"], a {
+    background-color: lightblue;
+    padding: 8px;
+}
+
+p {
+    background-color: white;
+    padding: 5px;
+}
